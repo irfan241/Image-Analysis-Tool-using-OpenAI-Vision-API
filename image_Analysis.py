@@ -28,11 +28,11 @@ def image_analysis(url):
         )
 
         return response.output_text
-    except Exception as e:
+    except Exception as e:is}")
         return f"Error: {e}"
 
 if __name__ == "__main__":
     while True:
         image_url = input("Enter the image URL: ")
         analysis = image_analysis(image_url)
-        print(f"\nImage Analysis:\n{analysis}")
+        print(f"\nImage Analysis:\n{analys
